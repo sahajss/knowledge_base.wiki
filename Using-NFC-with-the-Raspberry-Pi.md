@@ -2,6 +2,6 @@ For many IoT applications, the Raspberry Pi is a popular choice for computing fu
 
 # Setting up the hardware
 # Installing the software
-# Writing a program
+# Writing a Python program
 
 To be continued...
