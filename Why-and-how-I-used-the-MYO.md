@@ -33,3 +33,40 @@ asdkfjaldf
 
 Since keyboard("down") wasn't working, had to do this to keep up/down arrow held down
 ##Turning left and right realistically
+salkfjalsfj
+
+    function onPoseEdge(pose, edge)
+	if pose == "fingersSpread" then
+		myo.setLockingPolicy("none");
+		myo.debug("setup")
+		firstyaw=calYaw()
+		firstpitch=calPitch()
+	end
+    end
+calYaw and calPitch get current yaw and pitch of MYO
+
+    function onPeriodic()
+	myo.setLockingPolicy("none");
+	realpitch=myo.getPitch()
+	realyaw=myo.getYaw()
+
+	if firstyaw~=0 then
+		if realpitch+.25<firstpitch then
+			currentPlayer:stop()
+		else
+			if firstyaw>0 then
+				if realyaw>0 and realyaw<firstyaw then
+					currentPlayer:goLeft()
+				else
+					currentPlayer:goRight()
+				end
+			else
+				if realyaw<0 and realyaw>firstyaw then
+					currentPlayer:goRight()
+				else
+					currentPlayer:goLeft()
+				end
+			end
+		end
+	end
+    end
