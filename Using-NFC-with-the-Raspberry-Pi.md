@@ -3,14 +3,13 @@ For many IoT applications, the Raspberry Pi is a popular choice for computing fu
 # Setting up the hardware
 Beginning from a raw PN532 breakout board, one must first solder the row of pins opposite to the reader area. The two three-pin sets (SEL0, SEL1) must also be soldered. Once this is done, use two included plastic caps to turn SEL0 OFF and SEL1 ON. From there, the breakout board can be plugged into a small breadboard and wired up to a Pi Cobbler, specifically:
 
-Pi GPIO (via Cobbler) / PN532
-------------------------
-GND ~~~~~~~~~~~~~~~~ GND
-3.3V ~~~~~~~~~~~~~~~ 3.3V (same side as ground)
-18 ~~~~~~~~~~~~~~~~ SSEL/SCL/RX
-23 ~~~~~~~~~~~~~~~~ MOSI/SDA/TX
-24 ~~~~~~~~~~~~~~~~ MISO
-25 ~~~~~~~~~~~~~~~~ SCK
+### Pi GPIO (via Cobbler) / PN532
+GND ~~~~~~~~~~~~~~~ GND    
+3.3V ~~~~~~~~~~~~~~~ 3.3V (same side as ground)     
+18 ~~~~~~~~~~~~~~~~ SSEL/SCL/RX   
+23 ~~~~~~~~~~~~~~~~ MOSI/SDA/TX      
+24 ~~~~~~~~~~~~~~~~ MISO     
+25 ~~~~~~~~~~~~~~~~ SCK    
 
 The Pi Cobbler is inserted into the Raspberry Pi so that the cable is facing out and fits naturally.
 
@@ -19,12 +18,12 @@ The Pi Cobbler is inserted into the Raspberry Pi so that the cable is facing out
 Getting the NFC reader to work in code means downloading Adafruit's special library for the device.
 Type the following into Terminal:
 
-`sudo apt-get update
-sudo apt-get install build-essential python-dev git
-cd ~
-git clone https://github.com/adafruit/Adafruit_Python_PN532.git
-cd Adafruit_Python_PN532
-sudo python setup.py install`
+`sudo apt-get update`     
+`sudo apt-get install build-essential python-dev git`     
+`cd ~`     
+`git clone https://github.com/adafruit/Adafruit_Python_PN532.git`      
+`cd Adafruit_Python_PN532`     
+`sudo python setup.py install`     
 
 Now, in the `examples` folder, there are a few example Python programs. The most important of these are `readmifare.py` and `mcpi_write.py`. Be mindful that this library is built for a Minecraft-related project on Adafruit, so aspects of these programs will be geared towards that end. Thus it is best to write one's own Python program to achieve desired functionality.
 
