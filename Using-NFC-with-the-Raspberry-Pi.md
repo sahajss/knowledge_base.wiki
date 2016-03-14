@@ -31,7 +31,7 @@ Now, in the `examples` folder, there are a few example Python programs. The most
 
 Of course, depending on what one wants to do, there are a variety of different ways that one can structure a program for NFC. I will not give an entire example program, but will let you figure out how you want to make your own program with a few key pointers:
 
-* As of this time, my entire operating code is inside of a `while(1):` loop to keep going on scanning cards and processing information until the program is stopped.
+* As of this time, my entire operating code is inside of a `while(1):` loop to keep on scanning cards and processing information until the program is stopped.
 * A UID string for a Mifare device can be received from `n532.read_passive_target()`
 * The next step is to authenticate the UID via `n532.mifare_classic_authenticate_block(a,b,PN532.MIFARE_CMD_AUTH_B, CARD_KEY)` Where `a` is the UID string just set, and `b` is the block you want to write on the Mifare card. This function returns true if the authentication is successful and false if it is not. 
 * There are 16 blocks on each Mifare card, each with 16 bytes that you can write data on. 
