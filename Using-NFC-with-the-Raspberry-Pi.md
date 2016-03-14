@@ -7,10 +7,10 @@ Pi GPIO (via Cobbler) / PN532
 ------------------------
 GND ~~~~~~~~~~~~~~~~ GND
 3.3V ~~~~~~~~~~~~~~~ 3.3V (same side as ground)
-#18 ~~~~~~~~~~~~~~~~ SSEL/SCL/RX
-#23 ~~~~~~~~~~~~~~~~ MOSI/SDA/TX
-#24 ~~~~~~~~~~~~~~~~ MISO
-#25 ~~~~~~~~~~~~~~~~ SCK
+18 ~~~~~~~~~~~~~~~~ SSEL/SCL/RX
+23 ~~~~~~~~~~~~~~~~ MOSI/SDA/TX
+24 ~~~~~~~~~~~~~~~~ MISO
+25 ~~~~~~~~~~~~~~~~ SCK
 
 The Pi Cobbler is inserted into the Raspberry Pi so that the cable is facing out and fits naturally.
 
