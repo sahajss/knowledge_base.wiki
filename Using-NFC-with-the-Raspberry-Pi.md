@@ -40,4 +40,4 @@ Of course, depending on what one wants to do, there are a variety of different w
 * The actual write function is performed using `n532.mifare_classic_write_block(b, data)` where `b` is the int for the block number to write to, and `data` is the byte array of data. This function returns true if successful and false if it was not able to write to the card.
 
 
-Using these tips and looking at and running the example code, one should be able to build a program to utilize NFC functionality without much difficulty. Within the program, one can include additional code to access a database to allow data read to be used elsewhere, such as in a mobile app. Good luck!
+Using these tips and looking at and running the example code, one should be able to build a program to utilize NFC functionality without much difficulty. Within the program, one can include additional code such as accessing a database to allow data read to be used elsewhere, like in a mobile app. Good luck!
