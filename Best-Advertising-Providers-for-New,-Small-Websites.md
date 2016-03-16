@@ -1,1 +1,1 @@
-Fundamental to my project is the display of advertisements.
+Fundamental to my project is the display of advertisements. Therefore, I faced the problem of finding the best advertising provider that would display appropriate and unobtrusive ads that paid well.
