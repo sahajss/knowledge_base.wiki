@@ -5,7 +5,7 @@ For my project I created a driving simulator using the Oculus and MYO. For my pr
 #How I used it
 After doing some researching, I found that I didnt need to connect to the MYO to drive, but could instead just have the MYO acting as a keyboard and using motions and functions to indicate which keys were beng pressed. I then needed to be able to accelerate the car (up arrow), reverse the car(down arrow), reverse the car (space bar), and implement some way of turning the car left and right.
 ##Accelerating, reversing, and braking
-To accelerate and reverse the car I needed either the up or down arrow to be held down, but I also needed a way 
+To accelerate and reverse the car I needed either the up or down arrow to be held down, but I also needed a way to switch between them realistically. I decided to let the user switch between accelerating and reversing by making a fist. I used this because this is close to the motion they would make when they shift gears. The pose is detected in the inbuilt onPoseEdge function for MYO. The MYO also has a variable called edge, when edge is on that is when the pose is just made, edge being off is when the pose has just stopped being made. 
 
     function onPoseEdge(pose, edge)
         if pose == "fist" and edge=="on" then
@@ -13,7 +13,7 @@ To accelerate and reverse the car I needed either the up or down arrow to be hel
         end	
     end
 
-asdfasdf
+After the user makes a fist and it is detected my function accelrev runs. This function checks whether the user is accelerating or reversing and then switches it so that if they are accelerating and make a fist, they start to reverse. This function also connects the MYO to the keyboard and presses the up or down key based on acceleration or reversing.
 
     function ResearchPlayer:accelrev()
 		if(artoggle==0 ) then
@@ -28,15 +28,14 @@ asdfasdf
 		artoggle=1-artoggle
     end
 
-asdkfjaldf
+For some reason using the keyboard("down") function was't working to so fix this I made another function called accelrevtemp() which was the same as accelrev except it didn't change artoggle, I then put this function in the onPeriodic section of the code, which will call it every 10 milliseconds, basically acting as a continuous press of the up/down arrow keys when needed.
 
     function onPeriodic()
         currentPlayer:accelrevtemp()
     end
 
-Since keyboard("down") wasn't working, had to do this to keep up/down arrow held down
 ##Turning left and right realistically
-salkfjalsfj
+For turning left and right I wanted to use the position info the MYO provided to detect left and right, and use this to make the user perform a motion similar to a driving wheel. I used the yaw data because yaw is basically how far left and right the user has moved their hand. I first did this by letting the user set a middle point by spreading their fingers and getting the yaw at that point and using this as a middle point for the rest of the time, or until the user reset it. I created two functions called calYaw and calPitch to get the current yaw and pitch of the MYO.
 
     function onPoseEdge(pose, edge)
 	if pose == "fingersSpread" then
@@ -46,7 +45,7 @@ salkfjalsfj
 		firstpitch=calPitch()
 	end
     end
-calYaw and calPitch get current yaw and pitch of MYO
+After setting a midpoint I then needed a way of constantly checking for where the users hand is to see if they are left or right of the middle point. I used the inbuilt function of onPeriodic to act as a sort of main method in my code since it runs every 10 millisecond. Here I ran into a problem because instead of returning yaw from 0 to 6 from left to right, the MYO returns yaw like this: left0 -1 -2 -3 3 2 1 0right. To fix this I checked whether the midpoint yaw was negative or positive and based on that I wrote code for each possibility. I also had to make sure that the user had actualy started the game by setting a midpoint so I first checked to make sure that the firstYaw was not 0.
 
     function onPeriodic()
 	myo.setLockingPolicy("none");
