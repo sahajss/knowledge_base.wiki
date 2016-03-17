@@ -4,7 +4,7 @@ I started this project over the summer at the Naval Research lab, but my eight-w
 
 So this year when I started I figured that this high accuracy would translate, at least mostly, to my testing of all 16 personalities. I even had more data points for most of the other personalities. Unfortunately when I first ran the initial testing, straight with the data points (no cleaning of the data) I had an accuracy of about 0.01%. Amazing right?
 
-for path in types:
+    for path in types:
 	for filename in os.listdir(path):
 		user = filename.split(".")
 		if(user[1] == "log"):
@@ -23,7 +23,7 @@ for path in types:
 
 This segment adds users that have posted in more than one personality subreddit to an array. 
 
-for user in repeats:
+    for user in repeats:
 	mystr = user+":"
 	fill = {}
 	top = 0
@@ -56,13 +56,13 @@ Expecting this to have solved my problems I ran it again only to receive an accu
 
 I then looked at the subreddits that I used to “define” a personality. I noticed that several of them were the same between personalities. This wasn’t much of a problem since the level of visits was different…expect for AskReddit. Every single personality model visited this subreddit exponentially more than any other subreddit. So in my aggregation of data (calculation of getting the model subreddits) I took out consideration of AskReddit.
 
-def getTop(users, path):
+    def getTop(users, path):
 	top = {}
 	for user in users:
 		posts = users[user]
 		for post in posts:
 			if post != ‘AskReddit’:
-if post in top:
+    if post in top:
 				top[post] +=1
 			else	:
 				top[post] = 1
