@@ -1,4 +1,4 @@
-Location Services in Android Development
+#Location Services in Android Development
 
 ###tldr
 **Use Google's _FusedLocationProviderApi_ instead of the built-in Android location listener with GPS/Network provider.** If that's all you want from this, thank you for reading this far. If you are interested in the reasons behind my assertion, I invite you to continue below.
@@ -18,4 +18,8 @@ As stated, the FusedLocationProviderApi provides you with a quick and reliable m
 The backend to the FusedLocationProviderApi is much more complicated that I can explain in brief. In essence, it provides a more stable and reliable access to location data through the combination of location providers.
 
 ###How to use FusedLocationProviderApi?
-Well, I could detail how to use it, but why repeat what's already out there. There are tutorials on [Android Developer](https://developer.android.com/training/location/receive-location-updates.html), [TeamTreeHouse](http://blog.teamtreehouse.com/beginners-guide-location-android), and [Java Papers](http://javapapers.com/android/android-location-fused-provider/). TeamTreeHouse has consistently top quality tutorials and videos (though the majority of which are not free without subscription). I personally liked the Java Papers despite it being more of an example than a tutorial.
+Well, I could detail how to use it, but why repeat what's already out there? There are tutorials on [Android Developer](https://developer.android.com/training/location/receive-location-updates.html), [TeamTreeHouse](http://blog.teamtreehouse.com/beginners-guide-location-android), and [Java Papers](http://javapapers.com/android/android-location-fused-provider/). TeamTreeHouse has consistently top quality tutorials and videos (though the majority of which are not free without subscription). I personally liked the Java Papers despite it being more of an example than a tutorial.
+
+_If you made it this far, I greet you with the cliche "if you made it this far" sentence._
+
+_David Zhao '16_
