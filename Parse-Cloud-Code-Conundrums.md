@@ -27,33 +27,33 @@ I used Cloud Code functions to compare a users interests with the interests of a
 
 ##  My Cloud Code Function:
     'Parse.Cloud.define("findFriends", function(request, response) {
-  var userID = request.params.curUser;
-  var interests = request.params.ints;
-  var query = new Parse.Query(Parse.User);
-  var friendsList = [];
-  if (interests.length > 0)
-    query.find().then(function(results) {
-      if (results.length == 0) {
-        response.error("error");
-      } else {
-        for (var i = 0; i < results.length; i++) {
-          var friendInts = results[i].get("interests");
-          var same = 0;
-          if (friendInts) {
-            for (var y = 0; y < friendInts.length; y++) {
-              if (interests.indexOf(friendInts[y]) > -1) {
-                same += 1;
-              }
-            }
-          }
-          var threshold = 2;
-          if (same >= threshold) {
-            if (results[i].id != userID) {
-              friendsList.push(results[i]);
-            }
-          }
-        }
-        response.success(friendsList);
-      }
-    });
-    });'
+     var userID = request.params.curUser;
+     var interests = request.params.ints;
+     var query = new Parse.Query(Parse.User);
+     var friendsList = [];
+     if (interests.length > 0)
+       query.find().then(function(results) {
+         if (results.length == 0) {
+           response.error("error");
+         } else {
+           for (var i = 0; i < results.length; i++) {
+             var friendInts = results[i].get("interests");
+             var same = 0;
+             if (friendInts) {
+               for (var y = 0; y < friendInts.length; y++) {
+                 if (interests.indexOf(friendInts[y]) > -1) {
+                   same += 1;
+                 }
+               }
+             }
+             var threshold = 2;
+             if (same >= threshold) {
+               if (results[i].id != userID) {
+                 friendsList.push(results[i]);
+               }
+             }
+           }
+           response.success(friendsList);
+         }
+       });
+       });'
