@@ -25,7 +25,7 @@ ParseUser.getCurrentUser().put("title","Mobile Developer");
 ParseUser.getCurrentUser().saveInBackground();
 ```
 This would then send the information to Parse where it would be updated and displayed (for example), as shown in the following image:
-![](https://10477-presscdn-0-4.pagely.netdna-cdn.com/wp-content/uploads/2013/09/Screen-Shot-2013-09-17-at-9.49.15-AM.png)
+![](http://10477-presscdn-0-4.pagely.netdna-cdn.com/wp-content/uploads/2013/09/Screen-Shot-2013-09-17-at-9.49.15-AM.png)
 ### Querying
 When working with multiple users, I have found it is important to understand how to query all user data, and pick out specific information. For instance, if I wanted to gather a list of all people with a specific title stored in the cloud, I could conduct the following query in the cloud code:
 ```
