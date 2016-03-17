@@ -9,6 +9,7 @@
 
 ## My Javascript:
    This function just calls my cloud code, and feeds it some arguments for user's id, and a list of their interests
+    
     Parse.Cloud.run('findFriends', {
       curUser: user.id,
       ints: user.get("interests")
@@ -28,6 +29,7 @@
 
 ##  My Cloud Code Function:
    This is the actual cloud code function, that looks through the database and compares all users to the user it receives, and then returns a list of users that have a certain amount of interests in common with the original user.
+    
      Parse.Cloud.define("findFriends", function(request, response) {
      var userID = request.params.curUser;
      var interests = request.params.ints;
