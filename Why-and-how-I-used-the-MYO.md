@@ -1,7 +1,9 @@
 #What is the MYO
 The MYO is an armband that uses EMG sensors to measure electrical activity from the users muscles to detect five gestures made by your hansd. It also uses a 9-axis IMU(inertial measurement unit) to sense the motion, orientation, and rotation of the users forearm. The MYO transmits this info over Bluetooth to the computer.
 ##Why I used it
+For my project I needed to use something that could create a realistic driving motion. I was considering the leap motion, but found out that the MYO would be better because it already had pose detection built in and I could use the position information that the MYO provided to make the turning more accurate.
 #How I used it
+
 ##Accelerating, reversing, and braking
 asldjfalskfjd
 
