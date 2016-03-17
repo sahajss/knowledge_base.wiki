@@ -72,15 +72,15 @@ Essentially, this code uses an input and outputstream to read off a page. This p
 
 However, when transitioning into the web platform on Sublime and into HTML pages, it is hard to use this Java code. JavaScript can be used in the html script areas but not Java. So, the solution to this problem would be to create a PHP POST and GET system to receive data off the base to compare it to the username and password on the application. The code model would look something like this. 
 
-<?php
-   if( $_GET["username"] || $_GET["password"] ) {
+      <?php
+       if( $_GET["username"] || $_GET["password"] ) {
       echo $_GET['username']. "<br />";
       echo $_POST['password']."<br/>";      
       exit();
-   }
-?>
-<html>
-   <body>
+      }
+      ?>
+     <html>
+      <body>
    
       <form action = "<?php $_PHP_SELF ?>" method = "GET">
          Username: <input type = "text" name = "name" />
@@ -88,8 +88,8 @@ However, when transitioning into the web platform on Sublime and into HTML pages
          <input type = "submit" />
       </form>
       
-   </body>
-</html>
+      </body>
+    </html>
 
 Differentiating between your different languages is very important when moving across mobile and web applications. I am sure that JavaScript would also have an ability to work within my HTML page but I decided to go with the PHP POST and GET requests. 
 
