@@ -6,4 +6,6 @@ I began my journey and trial-and-error with Google AdSense. Google AdSense is ar
 
 Given the renown and credibility of Google, you would probably assume their advertising services are the most established in the mix. And you would be correct in your assumption. Google delivers quality across the board in all their services, and AdSense is no exception. Their ad selection is not only broad but professional; moreover, their user interface is friendly. So if Google AdSense is that great, I probably decided to use it, and this blog post ends here, right?
 
-**Unfortunately not.** Google AdSense never approved our application!
+**Unfortunately not.** Google AdSense never approved our application! So, down the rabbit hole I went in search of alternative advertising providers...
+
+# Amazon Advertising
