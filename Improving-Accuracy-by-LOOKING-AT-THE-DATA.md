@@ -1,8 +1,12 @@
+# My Project
 Remember the Myers Briggs personality test we all took freshman year? So my project is an Artificial Intelligence algorithm that looks at the subreddit for each Myers Briggs personality types and uses those users’ visit patters (what subreddits they visit and how often) to predict what a given user’s personality type. 
 
 I started this project over the summer at the Naval Research lab, but my eight-week internship only allowed me to look at the ENFJ and ISTP personalities. I tested users simply as a binary between these two and had a pretty high accuracy around 85%-90%.
 
-So this year when I started I figured that this high accuracy would translate, at least mostly, to my testing of all 16 personalities. I even had more data points for most of the other personalities. Unfortunately when I first ran the initial testing, straight with the data points (no cleaning of the data) I had an accuracy of about 0.01%. Amazing right?
+So this year when I started I figured that this high accuracy would translate, at least mostly, to my testing of all 16 personalities. I even had more data points for most of the other personalities. Unfortunately when I first ran the initial testing, straight with the data points (no cleaning of the data) I had an accuracy of about 0.01%. Amazing right? Nope.
+
+# First Solution - The Users
+So my first thought was that perhaps it was the users who post in many personalities and therefore are added into the calculation for multiple personality models. I figured that I should try to determine what personality these 'repeat' users are, and if I can't find that out then throw out those users.
 
     for path in types:
 	    for filename in os.listdir(path):
@@ -54,7 +58,8 @@ This sets it so that if the most visited subreddit has been visited more than th
 
 Expecting this to have solved my problems I ran it again only to receive an accuracy of about 5%.
 
-I then looked at the subreddits that I used to “define” a personality. I noticed that several of them were the same between personalities. This wasn’t much of a problem since the level of visits was different…expect for AskReddit. Every single personality model visited this subreddit exponentially more than any other subreddit. So in my aggregation of data (calculation of getting the model subreddits) I took out consideration of AskReddit.
+# Second Solution - The Subreddits
+Realizing that the solution to my problem went beyond the repeat users, I figured it had to be something about the actual way I was building my models for personality. I looked at the subreddits that I used to “define” a personality. I noticed that several of the most viewed subreddits were the same between personalities. This wasn’t much of a problem since the level of visits was different…expect for AskReddit. Every single personality model visited this subreddit exponentially more than any other subreddit. So in my aggregation of data (calculation of getting the models) I took out consideration of AskReddit.
 
     def getTop(users, path):
 	    top = {}
