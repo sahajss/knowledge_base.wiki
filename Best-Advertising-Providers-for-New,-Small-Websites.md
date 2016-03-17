@@ -4,4 +4,4 @@ Fundamental to my project is the display of advertisements on my website. Theref
 # Google AdSense
 I began my journey and trial-and-error with Google AdSense. Google AdSense is arguably the most well-known, recognized advertising provider; hence, it was the first place I looked to suit my needs. If you've seen advertisements on your favorite websites with "Ads by Google" at the bottom right corner (that is, if you don't have an adblocker), you have had experience with Google AdSense.
 
-As Google is the 
+Given the renown and credibility of Google, most would assume their advertising services are the most established in the mix. And they would be correct in such an assumption.
