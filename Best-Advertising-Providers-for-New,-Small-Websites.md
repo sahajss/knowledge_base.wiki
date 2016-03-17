@@ -8,4 +8,6 @@ Given the renown and credibility of Google, you would probably assume their adve
 
 **Unfortunately not.** Google AdSense never approved our application! So, down the rabbit hole I went in search of alternative advertising providers...
 
-# Amazon Advertising
+# Amazon Associates
+
+I next tried Amazon's advertisements. Initially, I was relieved that I discovered Amazon was also an advertising provider, as it is as reputable as Google.
