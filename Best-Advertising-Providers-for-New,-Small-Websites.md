@@ -2,4 +2,6 @@
 Fundamental to my project is the display of advertisements on my website. Therefore, I faced the problem of finding the best advertising provider that would display (1) _appropriate_ and (2) _unobtrusive_ ads that paid well. Read on to find out which advertising providers I tested, as well as the provider I deemed most appropriate for my website!
 
 # Google AdSense
-I began my journey and trial-and-error with Google AdSense. Google AdSense is arguably the most well-known, recognized advertising provider; hence, it was the first place I looked to suit my needs. If you've seen advertisements on your favorite websites with "Ads by Google" at the bottom right corner (that is, if you don't have an adblocker), you have experience with Google AdSense. As Google is 
+I began my journey and trial-and-error with Google AdSense. Google AdSense is arguably the most well-known, recognized advertising provider; hence, it was the first place I looked to suit my needs. If you've seen advertisements on your favorite websites with "Ads by Google" at the bottom right corner (that is, if you don't have an adblocker), you have had experience with Google AdSense.
+
+As Google is the 
