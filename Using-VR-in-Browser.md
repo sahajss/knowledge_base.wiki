@@ -33,9 +33,14 @@ The next browser I looked into was [Google Chromium](https://www.chromium.org/ge
 * Requires significantly more code in place of a VR plugin
 
 ###Implementation
-Again, like in Firefox, the issue had been appearing the screen in the Oculus. From what I can tell, the agreed upon fix has been this: `if (canvas.webkitRequestFullscreen) {
+Again, like in Firefox, the issue had been appearing the screen in the Oculus. From what I can tell, the agreed upon fix has been this: 
+
+`if (canvas.webkitRequestFullscreen) 
+{
   canvas.webkitRequestFullscreen({ vrDisplay: hmdDevice });
-} else if (canvas.mozRequestFullScreen) {
+} 
+else if (canvas.mozRequestFullScreen) 
+{
   canvas.mozRequestFullScreen({ vrDisplay: hmdDevice });
 }`
 
