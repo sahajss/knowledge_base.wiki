@@ -40,13 +40,15 @@ The easiest solution to this dilemma is to simply let your user remain unaware o
 
 So, that section for the echoing the program for the show became this:
 
-   if($i == 0){
-        echo "<li class='active'><a id='program-nav-$i' class='waves-effect waves-light truncate' onclick='javascript:openProgram($i)'>".mysql_result($result,$i,"Name")."</a></li>";
-    } elseif ($i == mysql_result($showVars, $showNum, "showinter")) {
-        echo "<li class='red'><a id='program-nav-inter' class='waves-effect waves-light white-text'>Intermission</a></li>";
-        echo "<li><a id='program-nav-$i' class='waves-effect waves-light truncate' onclick='javascript:openProgram($i)'>".mysql_result($result,$i,"Name")."</a></li>";
-    } else {
-        echo "<li><a id='program-nav-$i' class='waves-effect waves-light truncate' onclick='javascript:openProgram($i)'>".mysql_result($result,$i,"Name")."</a></li>";
-    }
+     if($i == 0){
+echo "<li class='active'><a id='program-nav-$i' class='waves-effect waves-light truncate' onclick='javascript:openProgram($i)'>".mysql_result($result,$i,"Name")."</a></li>";
+} elseif ($i == mysql_result($showVars, $showNum, "showinter")) {
+echo "<li class='red'><a id='program-nav-inter' class='waves-effect waves-light white-text'>Intermission</a></li>";
+echo "<li><a id='program-nav-$i' class='waves-effect waves-light truncate' onclick='javascript:openProgram($i)'>".mysql_result($result,$i,"Name")."</a></li>";
+} else {
+echo "<li><a id='program-nav-$i' class='waves-effect waves-light truncate' onclick='javascript:openProgram($i)'>".mysql_result($result,$i,"Name")."</a></li>";
+}
 
 Do you see where the intermission is supposed to go? No? Good. That's exactly how it should work. Make the website as easy to use as possible so that no one has to keep changing (and breaking) it in the future.
+
+Dhruv Gupta
