@@ -20,9 +20,9 @@ Then, I tried to design the website in a way that anyone with a bit of HTML, PHP
 
 For example:
 
-//Show Program prints here:
-   if($i == 0){
-        echo "<li class='active'><a id='program-nav-$i' class='waves-effect waves-light truncate' onclick='javascript:openProgram($i)'>".mysql_result($result,$i,"Name")."</a></li>";
+    //Show Program prints here:
+    if($i == 0){
+         echo "<li class='active'><a id='program-nav-$i' class='waves-effect waves-light truncate' onclick='javascript:openProgram($i)'>".mysql_result($result,$i,"Name")."</a></li>";
     } elseif ($i == mysql_result($showVars, $showNum, "showinter")) { //INSERT INTERMISSION NUMBER HERE!!!!!
         echo "<li class='red'><a id='program-nav-inter' class='waves-effect waves-light white-text'>Intermission</a></li>";
         echo "<li><a id='program-nav-$i' class='waves-effect waves-light truncate' onclick='javascript:openProgram($i)'>".mysql_result($result,$i,"Name")."</a></li>";
