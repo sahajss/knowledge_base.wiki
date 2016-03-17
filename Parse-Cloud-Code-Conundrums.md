@@ -24,7 +24,6 @@ I used Cloud Code functions to compare a users interests with the interests of a
       }
     });'
 
-***
 
 ##  My Cloud Code Function:
     'Parse.Cloud.define("findFriends", function(request, response) {
@@ -57,4 +56,4 @@ I used Cloud Code functions to compare a users interests with the interests of a
         response.success(friendsList);
       }
     });
-    });
+    });'
