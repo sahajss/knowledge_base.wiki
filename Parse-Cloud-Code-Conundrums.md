@@ -8,7 +8,7 @@ I used Cloud Code functions to compare a users interests with the interests of a
 ***
 
 ## My Javascript:
-    `Parse.Cloud.run('findFriends', {
+    Parse.Cloud.run('findFriends', {
       curUser: user.id,
       ints: user.get("interests")
     }, {
@@ -22,11 +22,11 @@ I used Cloud Code functions to compare a users interests with the interests of a
       error: function(error) {
         console.log("error: " + error.message);
       }
-    });'
+    });
 
 
 ##  My Cloud Code Function:
-    'Parse.Cloud.define("findFriends", function(request, response) {
+     Parse.Cloud.define("findFriends", function(request, response) {
      var userID = request.params.curUser;
      var interests = request.params.ints;
      var query = new Parse.Query(Parse.User);
@@ -56,4 +56,4 @@ I used Cloud Code functions to compare a users interests with the interests of a
            response.success(friendsList);
          }
        });
-       });'
+       });
