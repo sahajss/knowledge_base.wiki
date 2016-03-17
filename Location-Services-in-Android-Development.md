@@ -3,8 +3,7 @@ Work in progress...
 #Location Services in Android Development
 
 ###tldr
-**Use Google's _FusedLocationProviderApi_ instead of the built-in Android location listener with GPS/Network provider.**   
-If that's all you want from this, thank you for reading this far. If you are interested in the reasons behind my assertion, I invite you to continue below.
+**Use Google's _FusedLocationProviderApi_ instead of the built-in Android location listener with GPS/Network provider.** If that's all you want from this, thank you for reading this far. If you are interested in the reasons behind my assertion, I invite you to continue below.
 
 ###What Does Android Provide?
 Android gives you access to the location system service and, from which, you have a few options for retrieving location data. The `requestLocationUpdates()` function has multiple sets of arguments it can take, but the two consistent values are `minDist` and `minTime`. Their values indicate the minimum change in distance and minimum change in time before another location update can be sent.
