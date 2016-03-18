@@ -9,3 +9,31 @@ Recently, I lost most of the code for my application after accidentally deleting
 ##The Solution
 
 Knowing that I would have to sort through a .csv file, I decided to use PhoneGap and program my application using HTML instead. JQuery makes downloading .csv files much easier, and returns the .csv or .txt file sorted by commas, which in turn makes it simple to create a table in html and input all of my stock data into the table. 
+
+      $(document).ready(function(){
+      $("button").click(function(){
+          $("p").hide();
+            $.ajax({
+              type: "GET",
+              url: "https://www.quandl.com/api/v3/datasets/WIKI/" + symbol + ".csv",
+              dataType: "text",
+              success: function(data) {processData(data);}
+            });
+      });
+  });
+  function processData(allText) {
+    var allTextLines = allText.split(/\r\n|\n/);
+    var headers = allTextLines[0].split(',');
+    var lines = [];
+
+    for (var i=1; i<allTextLines.length; i++) {
+        var data = allTextLines[i].split(',');
+        if (data.length == headers.length) {
+
+            var tarr = [];
+            for (var j=0; j<headers.length; j++) {
+                tarr.push(headers[j]+":"+data[j]);
+            }
+            lines.push(tarr);
+        }
+    }
