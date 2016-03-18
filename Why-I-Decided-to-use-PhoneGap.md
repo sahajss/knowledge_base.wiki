@@ -40,3 +40,5 @@ Knowing that I would have to sort through a .csv file, I decided to use PhoneGap
        }
        // alert(lines);
      }
+
+I'm still experimenting with parsing through data in html tables, but it's much more efficient than using a single string that was returned using asynctask in Android Studio.
