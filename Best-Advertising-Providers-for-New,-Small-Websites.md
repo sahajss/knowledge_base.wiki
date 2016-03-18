@@ -10,8 +10,10 @@ Given the renown and credibility of Google, you would probably assume their adve
 
 # Amazon Associates
 
-I next tried Amazon's advertisements. Initially, I was relieved that I discovered Amazon was also an advertising provider, as Amazon is as reputable as Google. However, once I implemented their ads on my website, my smile quickly faded. I realized that I don't get any money unless somebody buys something from the advertisement I display. Most advertising providers pay on a cost-per-click or cost-per-thousand-impressions model, so I was very disappointed. Onto the next one.
+I next tried Amazon's advertisements. Initially, I was relieved that I discovered Amazon was also an advertising provider, as Amazon is, more or less, as reputable as Google. However, once I implemented their ads on my website, my smile quickly faded. I realized that I don't get any money unless somebody buys something from the advertisement I display. Most advertising providers pay on a cost-per-click or cost-per-thousand-impressions model, so I was very disappointed. Onto the next one.
 
 # PropellerAds Media
+
+Now I was starting to run out of ideas. I queried "google adsense alternatives" into Google and hoped for the best. Of the first few search results was for PropellerAds, and I experimented with it, hoping this would be the solution to monetizing my website.
 
 # PopAds
