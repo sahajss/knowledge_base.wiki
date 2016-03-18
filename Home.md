@@ -11,3 +11,4 @@ Additionally, post a link to your entry in the blackboard discussion board where
 * [Location Services in Android Development](https://github.com/TJAppsLab/knowledge_base/wiki/Location-Services-in-Android-Development)
 * [Backend DataStore Parse](https://github.com/TJAppsLab/knowledge_base/wiki/Backend-DataStore---Parse)
 * [Best Advertising Providers for New, Small Websites](https://github.com/TJAppsLab/knowledge_base/wiki/Best-Advertising-Providers-for-New,-Small-Websites)
+* [Why I decided to use PhoneGap](https://github.com/TJAppsLab/knowledge_base/wiki/Why-I-decided-to-use-PhoneGap)
