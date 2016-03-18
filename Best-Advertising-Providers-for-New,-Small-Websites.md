@@ -22,4 +22,8 @@ Now I was starting to run out of ideas. I queried "google adsense alternatives" 
 
 Another "google adsense alternative," I had low hopes for PopAds. **However, it turned out to be my winner.** Let's see why.
 
-1. **Appropriateness of advertisements.**
+1. **Appropriateness of advertisements.** PopAds, in sharp contrast to PropellerAds, advertises socially acceptable content. For example, one ad provided by PopAds was for somebody's food and cooking blog. Yay!
+
+2. **Unobtrusive advertisements.** PopAds has a special type of ad called a "pop under," which is exactly what it sounds like. Instead of being a conventional "pop up," the advertisement is launched below the current window. Excellent!
+
+### So if you are ever in need to monetize your small website, try Google AdSense first, but if that doesn't work out, I recommend giving PopAds a shot. Thanks for reading!
