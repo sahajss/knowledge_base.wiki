@@ -4,6 +4,8 @@ I started my application on Android Studio, the same way I would with any other 
 
 ##The Dilemma
 
-Recently, I lost most of the code for my application after deleting a user off of my computer
+Recently, I lost most of the code for my application after accidentally deleting the user account that contained my Android Studio files off my computer. As I was rebuilding my application, I learned about a program named PhoneGap that allowed the user to code mobile applications with HTML. I had the option of either creating my application through XML again or using HTML instead this time.
 
 ##The Solution
+
+Knowing that I would have to sort through a .csv file, I decided to use PhoneGap and program my application using HTML instead. JQuery makes downloading .csv files much easier, and returns the .csv or .txt file sorted by commas, which in turn makes it simple to create a table in html and input all of my stock data into the table. 
