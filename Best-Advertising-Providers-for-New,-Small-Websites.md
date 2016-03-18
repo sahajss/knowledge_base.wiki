@@ -14,6 +14,8 @@ I next tried Amazon's advertisements. Initially, I was relieved that I discovere
 
 # PropellerAds Media
 
-Now I was starting to run out of ideas. I queried "google adsense alternatives" into Google and hoped for the best. Of the first few search results was for PropellerAds, and I experimented with it, hoping this would be the solution to monetizing my website.
+Now I was starting to run out of ideas. I queried "google adsense alternatives" into Google and hoped for the best. Of the first few search results was for PropellerAds, and I experimented with it, hoping this would be the solution to monetizing my website. At first glance, PropellerAds seemed to be my solution. It was a breeze to implement -- just copying and pasting several lines of their code, and I had ads up and running on my website. They had a control panel where I could track my ad revenue generated. 
+
+**However...**
 
 # PopAds
