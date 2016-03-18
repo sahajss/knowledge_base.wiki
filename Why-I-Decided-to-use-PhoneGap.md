@@ -21,7 +21,8 @@ Knowing that I would have to sort through a .csv file, I decided to use PhoneGap
             });
       });
   });
-  function processData(allText) {
+
+      function processData(allText) {
     var allTextLines = allText.split(/\r\n|\n/);
     var headers = allTextLines[0].split(',');
     var lines = [];
