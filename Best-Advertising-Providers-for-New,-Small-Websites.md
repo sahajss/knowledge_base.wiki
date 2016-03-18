@@ -19,3 +19,5 @@ Now I was starting to run out of ideas. I queried "google adsense alternatives" 
 **However...** the ads were downright inappropriate.  They were the type of obscene ads you'd find on a sketchy website. No good. Trashed immediately.
 
 # PopAds
+
+Another "google adsense alternative," I had low hopes for PopAds. **However, it turned out to be my winner.**
