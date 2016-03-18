@@ -9,7 +9,8 @@ I create the webpage and then input what I want displayed (using client.println)
 
 #Print Wifi-Status
 Prints the status of the Wifi Shield to the Serial.
-        
+
+#Code        
         #include <SPI.h>
         #include <WiFi.h>
         
