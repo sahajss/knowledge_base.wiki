@@ -20,4 +20,6 @@ Now I was starting to run out of ideas. I queried "google adsense alternatives" 
 
 # PopAds
 
-Another "google adsense alternative," I had low hopes for PopAds. **However, it turned out to be my winner.**
+Another "google adsense alternative," I had low hopes for PopAds. **However, it turned out to be my winner.** Let's see why.
+
+1 **Appropriateness of advertisements.**
