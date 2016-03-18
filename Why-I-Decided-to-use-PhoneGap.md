@@ -42,3 +42,5 @@ Knowing that I would have to sort through a .csv file, I decided to use PhoneGap
      }
 
 I'm still experimenting with parsing through data in html tables, but it's much more efficient than using a single string that was returned using asynctask in Android Studio.
+
+The application runs much more quickly now that the program doesn't need to traverse through an entire string looking for specific character indexes, but just down a single column or two at the time. I'd recommend using PhoneGap to anybody who needs to work with files that may be too large or take too long to handle with the limited tools in Android Studio. Good luck, and have fun!
