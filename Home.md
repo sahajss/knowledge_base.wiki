@@ -10,3 +10,4 @@ Additionally, post a link to your entry in the blackboard discussion board where
 * [Using NFC with the Raspberry Pi](https://github.com/TJAppsLab/knowledge_base/wiki/Using-NFC-with-the-Raspberry-Pi)
 * [Location Services in Android Development](https://github.com/TJAppsLab/knowledge_base/wiki/Location-Services-in-Android-Development)
 * [Backend DataStore Parse](https://github.com/TJAppsLab/knowledge_base/wiki/Backend-DataStore---Parse)
+* [Best Advertising Providers for New, Small Websites](https://github.com/TJAppsLab/knowledge_base/wiki/Best-Advertising-Providers-for-New,-Small-Websites)
