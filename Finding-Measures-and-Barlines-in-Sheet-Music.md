@@ -1,0 +1,5 @@
+Tesseract Implementation
+The first problem I ran into with image-processing sheet music, was the OCR and OMR. I needed Tesseract to pull out words and numbers from a given piece of sheet music, with relatively high accuracy and I needed it to be able to return the bounding boxes of the locations of the words. Tesseract allowed me to pull out words such as 'ritardando' and 'accelerando', however one problem I still face is locating the bounding boxes.
+
+Image-Processing
+The second part of my process was to go down the page of sheet music and scan for the number of barlines and measurelines without confusing them with the stems of the notes themselves. I was able to come up with an algorithm to do this successfully, however, I found hire rates of success with sheet music with double clefs rather than single clefs. 
